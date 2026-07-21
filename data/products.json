@@ -1,0 +1,247 @@
+[
+  {
+    "id": "P101",
+    "name": "ThinkPad X1 Carbon",
+    "description": "Ultra-lightweight business laptop with Intel Core i7, 16GB RAM, 512GB SSD, long battery life, and high-performance keyboard for coding.",
+    "category": "Laptops",
+    "price": 1499.99
+  },
+  {
+    "id": "P102",
+    "name": "MacBook Pro 16-inch",
+    "description": "Apple M3 Max chip with 36GB unified memory, 1TB SSD, Liquid Retina XDR display. Top choice for video editing, AI development, and software engineering.",
+    "category": "Laptops",
+    "price": 2499.99
+  },
+  {
+    "id": "P103",
+    "name": "Dell XPS 15",
+    "description": "High-performance laptop featuring 13th Gen Intel i9, Nvidia RTX 4060, 32GB RAM, 4K OLED display. Designed for content creators and software developers.",
+    "category": "Laptops",
+    "price": 1899.99
+  },
+  {
+    "id": "P104",
+    "name": "ASUS ROG Zephyrus G14",
+    "description": "Compact gaming laptop powered by AMD Ryzen 9 and RTX 4070. High refresh rate screen, lightweight, ideal for gaming on the go.",
+    "category": "Laptops",
+    "price": 1599.99
+  },
+  {
+    "id": "P105",
+    "name": "MacBook Air M2",
+    "description": "Silent fanless design with M2 chip, 13.6-inch Liquid Retina display, up to 18 hours battery life. Great budget laptop for everyday productivity and light coding.",
+    "category": "Laptops",
+    "price": 1099.99
+  },
+  {
+    "id": "P106",
+    "name": "Keychron Q1 Pro Mechanical Keyboard",
+    "description": "Wireless custom mechanical keyboard with tactile switches, hot-swappable PCB, full aluminum body, and RGB backlighting.",
+    "category": "Peripherals",
+    "price": 199.99
+  },
+  {
+    "id": "P107",
+    "name": "Logitech MX Master 3S",
+    "description": "Ergonomic wireless mouse with ultra-fast MagSpeed scrolling, 8K DPI tracking on glass, quiet clicks, and multi-device connectivity.",
+    "category": "Peripherals",
+    "price": 99.99
+  },
+  {
+    "id": "P108",
+    "name": "Razer DeathAdder V3 Pro",
+    "description": "Ultra-lightweight wireless esports gaming mouse with 30K optical sensor, low latency wireless connection, and long battery life.",
+    "category": "Peripherals",
+    "price": 149.99
+  },
+  {
+    "id": "P109",
+    "name": "Dell UltraSharp 27 4K USB-C Hub Monitor",
+    "description": "27-inch 4K IPS display with 98% DCI-P3 color accuracy, USB-C 90W power delivery, ergonomic stand, built for programmers and designers.",
+    "category": "Monitors",
+    "price": 549.99
+  },
+  {
+    "id": "P110",
+    "name": "LG C3 42-inch OLED TV / Gaming Monitor",
+    "description": "4K Smart OLED TV with 120Hz refresh rate, G-Sync, FreeSync, deep blacks, low response time. Perfect for immersive gaming setups.",
+    "category": "Monitors",
+    "price": 899.99
+  },
+  {
+    "id": "P111",
+    "name": "Sony WH-1000XM5 Wireless Headphones",
+    "description": "Industry-leading active noise canceling wireless headphones with 30-hour battery life, crystal clear hands-free calling, and deep bass audio.",
+    "category": "Audio",
+    "price": 399.99
+  },
+  {
+    "id": "P112",
+    "name": "Apple AirPods Pro (2nd Gen)",
+    "description": "True wireless noise canceling earbuds with H2 chip, adaptive audio, spatial audio support, USB-C charging case.",
+    "category": "Audio",
+    "price": 249.99
+  },
+  {
+    "id": "P113",
+    "name": "JBL Charge 5 Bluetooth Speaker",
+    "description": "Portable waterproof Bluetooth speaker with bold JBL original pro sound, built-in powerbank, and 20 hours playtime.",
+    "category": "Audio",
+    "price": 179.99
+  },
+  {
+    "id": "P114",
+    "name": "Herman Miller Aeron Chair",
+    "description": "Iconic ergonomic office chair with breathable Pellicle suspension, adjustable posture fit support, and fully adjustable arms for desk workers.",
+    "category": "Furniture",
+    "price": 1295.00
+  },
+  {
+    "id": "P115",
+    "name": "Secretlab TITAN Evo Gaming Chair",
+    "description": "Ergonomic gaming chair featuring magnetic memory foam head pillow, lumbar support system, durable leatherette finish.",
+    "category": "Furniture",
+    "price": 549.00
+  },
+  {
+    "id": "P116",
+    "name": "Samsung T7 Shield 2TB External SSD",
+    "description": "Rugged external solid state drive with up to 1050 MB/s read speed, drop-proof, water/dust resistant IP65 rating.",
+    "category": "Storage",
+    "price": 159.99
+  },
+  {
+    "id": "P117",
+    "name": "Crucial P3 Plus 2TB NVMe M.2 SSD",
+    "description": "High-speed PCIe Gen4 internal SSD delivering sequential read speeds up to 5000 MB/s for desktop and laptop storage expansion.",
+    "category": "Storage",
+    "price": 119.99
+  },
+  {
+    "id": "P118",
+    "name": "Apple iPad Air (M1)",
+    "description": "10.9-inch Liquid Retina display, M1 processor, 12MP Ultra Wide front camera, supports Apple Pencil 2 for digital drawing and note taking.",
+    "category": "Tablets",
+    "price": 599.99
+  },
+  {
+    "id": "P119",
+    "name": "Samsung Galaxy Tab S9 Ultra",
+    "description": "Massive 14.6-inch Dynamic AMOLED 2X display, Snapdragon 8 Gen 2, includes S Pen, IP68 water resistance, powerful productivity tablet.",
+    "category": "Tablets",
+    "price": 1199.99
+  },
+  {
+    "id": "P120",
+    "name": "Google Pixel 8 Pro",
+    "description": "Powered by Tensor G3, advanced AI features, top tier camera system, 120Hz LTPO OLED display, clean Android software.",
+    "category": "Phones",
+    "price": 999.00
+  },
+  {
+    "id": "P121",
+    "name": "iPhone 15 Pro Max",
+    "description": "Titanium design, A17 Pro chip, customizable Action button, 5x Telephoto optical zoom camera, USB-C connectivity.",
+    "category": "Phones",
+    "price": 1199.00
+  },
+  {
+    "id": "P122",
+    "name": "Apple Watch Ultra 2",
+    "description": "Rugged 49mm titanium case, precision dual-frequency GPS, up to 36-hour battery life, 3000 nits display designed for outdoor sports and diving.",
+    "category": "Wearables",
+    "price": 799.00
+  },
+  {
+    "id": "P123",
+    "name": "Garmin Forerunner 965",
+    "description": "Premium GPS running and triathlon smartwatch with bright AMOLED display, full-color mapping, and advanced training metrics.",
+    "category": "Wearables",
+    "price": 599.99
+  },
+  {
+    "id": "P124",
+    "name": "Anker 737 Power Bank (PowerCore 24K)",
+    "description": "24,000mAh portable charger with 140W multi-device fast output, smart digital display, capable of charging laptops on the go.",
+    "category": "Accessories",
+    "price": 149.99
+  },
+  {
+    "id": "P125",
+    "name": "CalDigit TS4 Thunderbolt 4 Dock",
+    "description": "18 ports of expansion including 98W laptop charging, dual 4K/single 8K display support, 2.5Gb Ethernet, and SD card reader.",
+    "category": "Accessories",
+    "price": 399.95
+  },
+  {
+    "id": "P126",
+    "name": "Elgato Wave:3 USB Condenser Microphone",
+    "description": "Premium USB microphone for streaming, podcasting, and remote work meetings. Anti-distortion Clipguard tech and digital mixing software.",
+    "category": "Audio",
+    "price": 149.99
+  },
+  {
+    "id": "P127",
+    "name": "Logitech Brio 4K Webcam",
+    "description": "Ultra HD 4K webcam with HDR, auto light adjustment, dual noise canceling microphones, and Windows Hello facial recognition.",
+    "category": "Peripherals",
+    "price": 169.99
+  },
+  {
+    "id": "P128",
+    "name": "BenQ ScreenBar Monitor Light Bar",
+    "description": "E-reading LED desk lamp mounted on monitor, auto-dimming, no screen glare, saves space on small developer desks.",
+    "category": "Accessories",
+    "price": 109.00
+  },
+  {
+    "id": "P129",
+    "name": "Fully Jarvis Electric Standing Desk",
+    "description": "Motorized height adjustable desk with bamboo top, programmable memory preset controls, smooth lifting mechanism.",
+    "category": "Furniture",
+    "price": 649.00
+  },
+  {
+    "id": "P130",
+    "name": "Bose QuietComfort Ultra Headphones",
+    "description": "World-class active noise cancellation with spatial audio, custom acoustic tune, plush ear cushions, 24-hour battery battery life.",
+    "category": "Audio",
+    "price": 429.00
+  },
+  {
+    "id": "P131",
+    "name": "Sennheiser HD 600 Open Back Headphones",
+    "description": "Audiophile open-back studio monitor headphones delivering natural acoustics, neutral sound reproduction, high impedance.",
+    "category": "Audio",
+    "price": 399.95
+  },
+  {
+    "id": "P132",
+    "name": "SteelSeries Arctis Nova Pro Wireless",
+    "description": "Gaming headset with active noise cancellation, dual battery swap system, simultaneous 2.4GHz and Bluetooth connectivity.",
+    "category": "Audio",
+    "price": 349.99
+  },
+  {
+    "id": "P133",
+    "name": "Samsung Odyssey Neo G9 Gaming Monitor",
+    "description": "49-inch dual QHD super ultra-wide curved mini-LED monitor with 240Hz refresh rate and 1ms response time.",
+    "category": "Monitors",
+    "price": 1299.99
+  },
+  {
+    "id": "P134",
+    "name": "SanDisk 1TB Extreme PRO microSD Card",
+    "description": "High-speed U3 V30 microSDXC memory card with adapter, up to 200MB/s read speed, perfect for drones and handheld consoles.",
+    "category": "Storage",
+    "price": 119.99
+  },
+  {
+    "id": "P135",
+    "name": "Sonos Era 300 Smart Speaker",
+    "description": "Next-gen spatial audio speaker with Dolby Atmos, Wi-Fi streaming, Bluetooth, line-in, micro-tuning acoustics.",
+    "category": "Audio",
+    "price": 449.00
+  }
+]
